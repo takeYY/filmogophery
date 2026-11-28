@@ -1,5 +1,6 @@
 "use client";
 
+import { MovieCard } from "@/components/MovieCard";
 import { Movie } from "@/interface/index";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
