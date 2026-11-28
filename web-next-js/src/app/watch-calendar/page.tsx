@@ -84,8 +84,9 @@ export default function Page() {
               >
                 <Image
                   src={
-                    posterUrlPrefix +
-                    (wh.movie.posterURL || "/Agz71U0wcesx87micVn731Z1vPu.jpg")
+                    wh.movie.posterURL
+                      ? posterUrlPrefix + wh.movie.posterURL
+                      : "/no-poster.svg"
                   }
                   alt={wh.movie.title}
                   width={92}

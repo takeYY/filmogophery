@@ -143,10 +143,9 @@ export default function Home() {
                       >
                         <Image
                           src={
-                            posterUrlPrefix +
-                            (trend.posterURL
-                              ? trend.posterURL
-                              : "/Agz71U0wcesx87micVn731Z1vPu.jpg")
+                            trend.posterURL
+                              ? posterUrlPrefix + trend.posterURL
+                              : "/no-poster.svg"
                           }
                           alt="ポスター画像"
                           className="img-fluid"
