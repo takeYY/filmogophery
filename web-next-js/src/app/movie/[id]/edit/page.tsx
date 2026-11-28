@@ -95,10 +95,9 @@ export default function Page({ params }: { params: { id: string } }) {
               {/* ポスター */}
               <Image
                 src={
-                  posterUrlPrefix +
-                  (movieDetail.posterURL
-                    ? movieDetail.posterURL
-                    : "/Agz71U0wcesx87micVn731Z1vPu.jpg")
+                  movieDetail.posterURL
+                    ? posterUrlPrefix + movieDetail.posterURL
+                    : "/no-poster.svg"
                 }
                 className="img-fluid rounded-start"
                 width={350}

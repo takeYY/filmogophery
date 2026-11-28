@@ -31,8 +31,9 @@ export function MovieCard({
   overlay,
   actions,
 }: Props) {
-  const posterSrc =
-    posterUrlPrefix + (movie.posterURL ?? "/Agz71U0wcesx87micVn731Z1vPu.jpg");
+  const posterSrc = movie.posterURL
+    ? posterUrlPrefix + movie.posterURL
+    : "/no-poster.svg";
 
   const cardContent = (
     <div className="row g-0">
